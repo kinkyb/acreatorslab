@@ -45,6 +45,11 @@ All payment links point OUT to individual product domains (`acaption.com`, `gifp
 ## Community Resources — REMOVED 2026-12-07
 ⛔ **The "Community Resources" section (KinkyBeatricePro.com script-pack links + disclaimer) was DELETED on 2026-12-07** at the user's explicit instruction to carry no kinky sites/profiles on the site. Its slot now holds the **Proof** band (live-walkthrough CTA). Also removed the same day: the `kinkybeatrice.com` "live example" in the CustomSites card. Do NOT restore any of these. This supersedes the prior "disclaimer must remain" rule.
 
+## 2026-12-10 — Stream 09 "Custom Landing Pages" (live)
+Added **Stream 09 — Custom Landing Pages** (`#landing-pages`, "Live · Done For You", tag "Your Own Domain") at the end of the Automation section. Lead line, user-chosen verbatim: **"Building & hosting fully customised landing pages for adult creators."** ⛔ It deliberately overlaps the existing **CustomSites** tool card (`#customsites`, Tools → Web Development) — user chose to **keep both** (Stream 09 = done-for-you hosted page; CustomSites = web-dev builds incl. hub pages, funnels, multi-page sites). Each carries a last bullet linking to the other. Don't merge or delete either without asking. Same line was added to the ACreatorsLab flyers (Dropbox `aCreatorsLab Flyers/`, 9:16 + `telegram-3x4/`).
+⚠️ `.tool-features li` is a flex row: any `<li>` containing a link must wrap its text in one `<span>`, or the link splits into a second column.
+**Deploys go via `git push origin main`** (site is GitHub-linked, `stop_builds=false`; the last production deploys were git builds). The `netlify deploy --prod --dir` CLI route below also works — don't do both for one change.
+
 ## 2026-12-07 — Sales-pitch overhaul (live)
 Reworked `index.html` from the OF/X/Telegram sales pitch and deployed. Added: **Media Pipeline** section (`#pipeline`), **Compliance & Safety** section (`#compliance`, nav label "Safety"), **Proof** band (`#proof`), plus two new Automation streams — **07 X Growth Engine** and **08 RT Group Automation** (RT-group link collection + auto-reciprocation), both X/Twitter. Hero + meta dropped the brittle "Seven AI-powered tools" claim for a tools-plus-automation line. Desktop-app platform tags fixed "Any Platform" → "Mac & Windows" (PerfectStudio, ImageTagger, VideoTagger). Contact switched to Telegram (see above).
 
